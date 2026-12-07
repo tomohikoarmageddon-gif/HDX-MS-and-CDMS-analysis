@@ -13,6 +13,8 @@ data/**
 !data/README.txt
 outputs/
 output/
+*_results/
+AnalysisResults*/
 *_output/
 *_outputs/
 *.png

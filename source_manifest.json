@@ -1,119 +1,27 @@
 [
   {
     "path": ".gitignore",
-    "sha256": "39778b3ba110f373c7cfed7e073de6c66e28e8685a8c78997299681b9ae77274"
+    "sha256": "46e8b0234673d095a152a7a804a110b6fe5c08090b69a8da031adebd343edbc9"
   },
   {
     "path": "README.md",
-    "sha256": "8556c12f0648db90f986b7e2fd981b98539d39f610689853e629017eb633e31a"
+    "sha256": "a9f22d62bbcffc74e4757205e2d1c06e7f5e44d7fdf056d13cad0fc984ef40a9"
   },
   {
     "path": "bimodal/Bimodal_analysis_HDX_Good-4C.ipynb",
     "sha256": "4bb46b7e50178494d0a52e258cdafedaeed7f2fcd87fc182f8b094e5aafb35bf"
   },
   {
-    "path": "bimodal/Bimodal_analysis_HDX_Good.ipynb",
-    "sha256": "efa51d0dcae9e45cb227e268feb3a36df688282c5df26217a825e0bdd21277e5"
+    "path": "cdms/AAV_Full vs Empty.py",
+    "sha256": "2967658e4ef7e3d8fefe8c3869e9a6795e97a9e8c030c2ddb912e660457568da"
   },
   {
-    "path": "bimodal/legacy/Bimodal_analysis.ipynb",
-    "sha256": "a9b90b7a34ce1b252f2696adddccb26a31c53d978ea48cd2ab2619e44524ad4c"
-  },
-  {
-    "path": "bimodal/legacy_cli/bimodal_analysis_finalver.py",
-    "sha256": "f447f219901546ceae2759c15a5b7c3f5af496ddb3878c3e712bdf128f6e90e0"
-  },
-  {
-    "path": "bimodal/legacy_cli/run_bimodal_analysis.ipynb",
-    "sha256": "16102c596de12ba808e7d9f8ca9e92de76ce346eb081cee52688fa0395227952"
+    "path": "cdms/README.md",
+    "sha256": "75178c68ab494088ab57e474c6271e4adf1a7382e2ce94b9b4b02130cc3a84f0"
   },
   {
     "path": "data/README.txt",
     "sha256": "f462875b34bf276c93782a08628ed9abe763b3507ddad1fe4df0c42d74190ccf"
-  },
-  {
-    "path": "examples/dataset_specific_woods/make_cumulative_woods_plot.py",
-    "sha256": "d409f81366e261d27df339c647e0085774da8777499162054f98296ef082e99e"
-  },
-  {
-    "path": "examples/dataset_specific_woods/make_finalver_woods_plot.py",
-    "sha256": "20f9d57740b18f25778cd5a84be16d957f7a9609c1fbcc06ad4a17d726540a85"
-  },
-  {
-    "path": "examples/dataset_specific_woods/make_reference_woods_plot.py",
-    "sha256": "4c3327aa21708d9b96ded410ac6a791ee7d8080f2fb2a3ad4ae46bcbb6a10684"
-  },
-  {
-    "path": "examples/dataset_specific_woods/make_woods_plot.py",
-    "sha256": "4b6063cd44038692929d645b4145a5edf0699b257f8e57b2884517264da082d3"
-  },
-  {
-    "path": "hdx_ms/aav8_sublocalization_uptake.ipynb",
-    "sha256": "04c0dfacd52779b8d52db32498ef2fa9bd03eaaa082e7fc8fa0c80fdba757eb2"
-  },
-  {
-    "path": "hdx_ms/aav8_sublocalization_uptake.py",
-    "sha256": "da62d8b7748344c7785d30669fed06f28b31af5fd7ca41016f626dae46dda533"
-  },
-  {
-    "path": "hdx_ms/align_bx_fulld_charge.ipynb",
-    "sha256": "de7144dbc51fdbda8540c4370099738ac5568b724213aff2ac9364b262e2bae0"
-  },
-  {
-    "path": "hdx_ms/build_uptake_supplement_word.py",
-    "sha256": "27640d6b6114efb79516679e5799ad306add33f56798c813ab09e7c67f002421"
-  },
-  {
-    "path": "hdx_ms/export_graphpad_uptake.ipynb",
-    "sha256": "7ea29d8b588a5117db706a78b17609249c7994f99a24aea97f27a11e8be01379"
-  },
-  {
-    "path": "hdx_ms/export_single_peptide_metal_concentration_graphpad.ipynb",
-    "sha256": "52da207b6aae485c92bb8dcf85397621fd037628cceb6e47b566c12b2fb139df"
-  },
-  {
-    "path": "hdx_ms/export_uptake_individual_png.py",
-    "sha256": "159f1953a51d81ff890437596bc9d7d690e14d36e985aca6f75286e4e2cf4881"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/README.md",
-    "sha256": "5ae3faec1a796a37b72364ea6b42deb4c4b14095f5737d56a3da0f4adea56465"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/analysis.py",
-    "sha256": "2e0ff8492b615ee57e1d4c076dcdd0379004e76a2dd29621473b7ac636cd3e40"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/app.py",
-    "sha256": "20eecebe0a09b94c3f9588d2d52fc7e7994310a6a8f18b1db163204c06f5a8f4"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/run_gui.command",
-    "sha256": "ae376aa3e5edb535321a176b07db5283676d70495d65ae0d181c3dff89cf2721"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/run_http.command",
-    "sha256": "9de4fe96b10a154278b31fbb7c575010f7f48010debd19a7860d82d50bccda66"
-  },
-  {
-    "path": "hdx_ms/hdx_peptidepool_gui/web_app.py",
-    "sha256": "a1425225f612a4b37aeb6134f2c5996ce9290848ec23713caaa8c99b6ea3fd7a"
-  },
-  {
-    "path": "hdx_ms/hdx_uptake_plots.ipynb",
-    "sha256": "4fd5566201b51f67628d1765e8a89fcaa324ab3c160fc74b76cb705e2f5c7d06"
-  },
-  {
-    "path": "hdx_ms/hdx_uptake_plots.py",
-    "sha256": "e53d1c093cc90c991217138f03ea2141e7391d515855343f9bf177c6b172f791"
-  },
-  {
-    "path": "hdx_ms/merge_and_align_bx_charge.ipynb",
-    "sha256": "12ee4c7d053cb01b57e75833a7b7c3c026ec9b5f8114078194b3ca98b9a53080"
-  },
-  {
-    "path": "hdx_ms/merge_bx_unify_charge.ipynb",
-    "sha256": "40d69f28053e22f76d3a3cd9788766ab23cc67e1b4bf160b2acb65e012ff7ebd"
   },
   {
     "path": "hdx_ms/pdla_pf_profiles.ipynb",
@@ -128,18 +36,6 @@
     "sha256": "da886a13174edcd2152411e9b5a240ffdb35ab0f659683b19447b5d81043b9e3"
   },
   {
-    "path": "hdx_ms/peptide_uptake_graphpad_da.ipynb",
-    "sha256": "6ea1502625f83d18015a9783ca6aa2d7c27bf7ac63424658384124e94a5bfa43"
-  },
-  {
-    "path": "hdx_ms/peptide_uptake_graphpad_da.py",
-    "sha256": "d8a7b923c37d702dcef8daeee02ea108079cd1c6bff3eba89218a5db90d58c96"
-  },
-  {
-    "path": "hdx_ms/peptide_uptake_graphpad_theoretical_maxd.ipynb",
-    "sha256": "173325485cd37107fea3773aba899b51028c993e40d601b6fc68052bf54609d3"
-  },
-  {
     "path": "hdx_ms/pf_uptake_overlay.ipynb",
     "sha256": "91e368b7328c1d26dd80aca177940ea1f956a812d66f5803defc1b5dbd913825"
   },
@@ -152,30 +48,6 @@
     "sha256": "459f21602e7c18357a755eeefd371cd50bd1883233b275c5b889821e3400474c"
   },
   {
-    "path": "hdx_ms/plot_back_exchange.ipynb",
-    "sha256": "2bb1149232bb99b7257fddcb0dc0f95ba9fcc1341485e4664551bfd1bf732052"
-  },
-  {
-    "path": "hdx_ms/plot_control_metals_a4_pages.py",
-    "sha256": "3140468495ca222540641d40a209717021f10672d466a592b557195880d79153"
-  },
-  {
-    "path": "hdx_ms/plot_single_peptide_metal_concentration.ipynb",
-    "sha256": "ce0a6442f3eb9182badef2b9a06999d1b2c3dee7d678eb2effe604283c0a5720"
-  },
-  {
-    "path": "hdx_ms/plot_single_peptide_metal_concentration_percent.ipynb",
-    "sha256": "1bcafb6ee44395e98f4c6260bf05bec6f21310844dd2e4dd4eb6eb31c0bdb59c"
-  },
-  {
-    "path": "hdx_ms/plot_uptake_percent_from_bx.ipynb",
-    "sha256": "4e8947f2d974e8737a818454d2ca7a13142bcde20faead033613206bbeb1d02a"
-  },
-  {
-    "path": "hdx_ms/plot_uptake_pool_a4.py",
-    "sha256": "f3edfd2f2b95642603225fd04672a211aa95cc5366e36e8baeb95e8cc73f4b87"
-  },
-  {
     "path": "hdx_ms/plot_woods.ipynb",
     "sha256": "95b04740ea7ef2d52a59cfd9735ffd8fb21c4c42b1ac409e3989472638d21c18"
   },
@@ -184,104 +56,36 @@
     "sha256": "335f9b184c31446563f48c6bf8a481959d8e0416df838787e3e3d3689db785c8"
   },
   {
-    "path": "hdx_ms/plot_woods_volcano.ipynb",
-    "sha256": "e2a2b5553b837894d937c80bb6a6f8c7249e9e50a3bc7b448d85889a490d3fbe"
+    "path": "nano_dsf/ForJupyter/README.md",
+    "sha256": "ccc1317d2e3b1b8be001cff4d2845c2c2e3caedbff1ff1570e2b20f867a7c173"
   },
   {
-    "path": "hdx_ms/plot_woods_volcano.py",
-    "sha256": "96e788ccda3953f026f8139c017ff4706f69bda5f32eca7235924b26a6eada06"
+    "path": "nano_dsf/ForJupyter/nano_dsf_meltcurve_analysis.ipynb",
+    "sha256": "9b4cb8d2252917012643ee2a9b16365ec62d2cdcac1d4742df91d6adba931366"
   },
   {
-    "path": "hdx_ms/scripts/align_bx_fulld_charge.py",
-    "sha256": "63d7612adc34eb973e5087a9c9dc69b1aa47a3275dba1d032fe1894e1cbe0b44"
+    "path": "nano_dsf/PythonScript/README.md",
+    "sha256": "c45e96bf11f2b271e986673d89f10daf21e400efe05c448fb8fc1ea876c5a8a7"
   },
   {
-    "path": "hdx_ms/scripts/align_fulld_charge.py",
-    "sha256": "4fad4729b033f2f493b5d170aa8b48d5a08d492759596829349f9538b9b2a419"
+    "path": "nano_dsf/PythonScript/nano_dsf_meltcurve.py",
+    "sha256": "6c6d03c494e2d26cf2e68a0dfaadc36ce811c78c1e50febe550ed0bfbc98fb1b"
   },
   {
-    "path": "hdx_ms/scripts/copy_fulld_from_state.py",
-    "sha256": "60d2ab1d1c99d9f507a971397fc7f1c25f2a5691f42c5b32aee4da6dc5ab79b9"
-  },
-  {
-    "path": "hdx_ms/scripts/export_graphpad_uptake.py",
-    "sha256": "016c5fb419454cf5e86e522cbb8aafdbd110269bc3f5e4a6ace5dd513bbf6733"
-  },
-  {
-    "path": "hdx_ms/scripts/export_single_peptide_metal_concentration_graphpad.py",
-    "sha256": "729de95d56a054c04497b5c10d881e91708ea2f0f49f24792f6613b2d90f5a0c"
-  },
-  {
-    "path": "hdx_ms/scripts/merge_and_align_bx_charge.py",
-    "sha256": "fd745735a5ff295a45301d85f0e50474eab40d44eb250b4de58419f82633af4f"
-  },
-  {
-    "path": "hdx_ms/scripts/merge_bx_unify_charge.py",
-    "sha256": "a7534ac1d476a4b210a642bbf392481473a4c65b1c819f6cf35f55bfed4d67e2"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_all_metal_concentration_uptake.py",
-    "sha256": "5f293cb9fbfd2172c7c9ec95ca593b62c2efc3d7866859fb883d3ea1e5f677fc"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_fulld_backexchange.py",
-    "sha256": "31827db022a52465812cf71694ef8b351822800c8132f2c8cf863963fc4e50c3"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_hdx_uptake.py",
-    "sha256": "73a1c302bb2f4b575c1d1eff6975664d3f92a2c948d6831392008da2de04ec6d"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_metal_concentration_uptake.py",
-    "sha256": "e990cb0e4b4e542e11b7ccd3b6cec7208a57da8373fbab1b3952de93e7598a89"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_uptake_percent_from_bx.py",
-    "sha256": "98e1d288585351f7a27c5e1b803c3d4696b03993b48f027f02f84a93bca65262"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_woods.py",
-    "sha256": "335f9b184c31446563f48c6bf8a481959d8e0416df838787e3e3d3689db785c8"
-  },
-  {
-    "path": "hdx_ms/scripts/plot_woods_volcano.py",
-    "sha256": "96e788ccda3953f026f8139c017ff4706f69bda5f32eca7235924b26a6eada06"
-  },
-  {
-    "path": "hdx_ms/uptake_a4_pngs_to_pdf.py",
-    "sha256": "7b91aa7ac986b87a2ac1c1082666383a9821d6a028d620cdf511b8d426d738f5"
-  },
-  {
-    "path": "hdx_ms/uptake_pool_a4_pdf.ipynb",
-    "sha256": "2a9d006fb569579c80c289403ca62f72f734dca59dbd8823cdc807a1e7842af7"
-  },
-  {
-    "path": "hdx_ms/uptake_pool_a4_pdf.py",
-    "sha256": "cae30667d30cdca0e48d9affdf2b4c4c5b23bb06a5454de98b95948992bcdc8d"
-  },
-  {
-    "path": "hdx_ms/uptake_pool_a4_pdf_requirements.txt",
-    "sha256": "b6ae7433707fc514eaa483ea7bb00dd51d3c0147c863b84f420e35bfa7ce7119"
-  },
-  {
-    "path": "hdx_ms/uptake_word_requirements.txt",
-    "sha256": "76653efc38c3a9ad742f38daceb7c748351cf90b177ab7b900a1c77e5d455e3d"
-  },
-  {
-    "path": "other_assays/Thermal_Shift_Assay_byDSF.py",
-    "sha256": "6970fbe00fe4397cbe4e5fdd48f77974781ae1ca8b7c1e9bef4e9a3b4887ffdb"
+    "path": "nano_dsf/PythonScript/requirements.txt",
+    "sha256": "8adb73293fdd1323e78ee0188aa6877a74f0633f6cbdf58cf1ccde05b9a69a83"
   },
   {
     "path": "requirements.txt",
-    "sha256": "28541b797c1b3a01b7f1443e95cc9783702286b91c8b51e364ccd4ee0d6fb20d"
+    "sha256": "75342e09fa141773f9f8a997b605d966b8f1aadc0a1d88e2f9a795cc18498cd2"
+  },
+  {
+    "path": "tests/test_nano_dsf_and_cdms.py",
+    "sha256": "1059f5f4ffd6966d8d544552536ac0251321421ab015305ca269e6ee915c1d34"
   },
   {
     "path": "tests/test_pdla_pf_profiles.py",
     "sha256": "5bd0c7514f2a09651fcc0e91747d20880f9b0cf3eb6cdab51f22ccc542ebb145"
-  },
-  {
-    "path": "tests/test_peptide_uptake_graphpad_da.py",
-    "sha256": "7d58f57afbfe3d4a48aae7245b60a9744da318fff57aff776e47d37d5fc0a23f"
   },
   {
     "path": "tests/test_pf_uptake_overlay.py",
